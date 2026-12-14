@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "ultrasmp002.aternos.me",
+    "port": 16893,
+    "version": "26.2"
   },
   "position": {
     "enabled": true,
